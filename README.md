@@ -22,6 +22,13 @@ Durante o jogo, cada lugar tem o seu som de ambiente (sirene, fogo, chuva, multi
 - Prefere digitar? Aperte uma letra e escreva o comando (ex.: `PEGUE A FACA`).
 - O SALVAR só vale enquanto a página estiver aberta.
 
+## Manual e walkthrough
+
+- [Manual do Sobrevivente](docs/COLHEITA_ZERO_Manual.pdf) (PDF, livreto A5): como jogar, menu de ações, comandos e
+  dicas — **sem a solução**.
+- [Walkthrough completo](docs/COLHEITA_ZERO_Walkthrough.pdf) (PDF, A4): mapa, itens, todas as soluções, rotas de
+  pontuação máxima e os três finais — **contém a solução do jogo**.
+
 ## Beta testers
 
 Anotem o que acharem: travamentos, textos errados, partes confusas, onde empacaram.
