@@ -12,6 +12,8 @@ O MSX liga sozinho e o jogo começa depois da logomarca (uns 20 segundos). Deixe
 
 A abertura toca um lundu original. Com o chip FM (MSX-MUSIC, já ligado no link acima, ou FM-PAC num MSX de verdade) ela sai com clarinete, banjo, baixo e bateria; sem FM, toca no som padrão do MSX.
 
+Durante o jogo, cada lugar tem o seu som de ambiente (sirene, fogo, chuva, multidão, vento, ondas...), e o lundu volta em tom maior na chegada à Ilha do Mosqueiro, ou lento e dramático se a fome vencer.
+
 ## Como jogar
 
 - **Clique na tela do emulador** antes de usar o teclado.
