@@ -20,6 +20,7 @@ Durante o jogo, cada lugar tem o seu som de ambiente (sirene, fogo, chuva, multi
 - No começo, escolha o modo com as **setas ↑↓** e **ENTER** (ou tecle **1** ou **2**): **1** = Sobrevivência (com fome e pontos), **2** = Exploração. Depois de escolher, aguarde: a primeira tela demora um pouco para carregar.
 - **Setas ↑↓** escolhem a ação no menu, **ENTER** confirma, **ESC** volta.
 - Prefere digitar? Aperte uma letra e escreva o comando (ex.: `PEGUE A FACA`).
+- Cada lugar novo é lido do disquete e leva uns 14 segundos. Voltar a um dos dois últimos lugares por onde você passou leva uns 4: o jogo guarda essas telas e não lê o disquete de novo. A volta da ajuda também é rápida.
 - O SALVAR só vale enquanto a página estiver aberta.
 
 ## Manual e walkthrough
